@@ -3,5 +3,5 @@
 <p>This is a site that will contain all the things that was learned in the CHSS Business class.</p>
 * [Unit 1](https://github.com/sarahgale444/Website-final-assignment/wiki/unit-1)
 * [Unit 2](https://github.com/sarahgale444/Website-final-assignment/wiki/Unit-2)
-*[Unit 3](https://github.com/sarahgale444/Website-final-assignment/wiki/Unit-3) 
+* [Unit 3](https://github.com/sarahgale444/Website-final-assignment/wiki/Unit-3) 
 
