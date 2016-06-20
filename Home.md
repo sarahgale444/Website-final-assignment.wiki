@@ -8,3 +8,37 @@
 * [Unit 4](https://github.com/sarahgale444/Website-final-assignment/wiki/Unit-4)
 * [Unit 5](https://github.com/sarahgale444/Website-final-assignment/wiki/Unit-5)
 * [Unit 6](https://github.com/sarahgale444/Website-final-assignment/wiki/Unit-6)
+
+<div style: height:100px;
+            width:100px;
+            background-color:#b3e6ff;>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
