@@ -1,4 +1,4 @@
-<head><h3> Final Assignment Webpage!</h3></head>
+<head><h1> Final Assignment Webpage!</h1></head>
 <body>
 <p>This is a site that will contain all the things that was learned in the CHSS Business class.</p>
 ## Links
