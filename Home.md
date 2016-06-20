@@ -10,8 +10,8 @@
 * [Unit 6](https://github.com/sarahgale444/Website-final-assignment/wiki/Unit-6)
 <div style: background-color=#b3e6ff
             height:50px
-
-<button type="button">Click Me!</button>
+            width:50px>
+<button type="button">Click Me!</button></div>
 
 
 
