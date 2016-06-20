@@ -7,7 +7,7 @@ git push -u origin master
 
 <head><h3> Final Assignment Webpage!</h3></head>
 <body>
-<p>This is a site that will contain all the things that was learned in the CHSS Business class.
-[Unit 1 links](https://github.com/sarahgale444/Website-final-assignment/wiki/unit-1)</p>
+<p>This is a site that will contain all the things that was learned in the CHSS Business class.</p>
+
 
 
