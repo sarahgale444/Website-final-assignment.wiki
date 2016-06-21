@@ -24,7 +24,8 @@
       <li><a href="#"><a href="http://www.everydayim.com/">Link 4</a>
       <li><a href="#"><a href="http://www.theuselessweb.com/">Link 5</a>
         <ul>
-
+<p><h3> Here is a picture that I did from scratch on Google Draw.</h3></p>
+![Photo that I did on Google Draw](file:///C:/Users/user1/Downloads/House%20(1).pdf)
 
 
 
